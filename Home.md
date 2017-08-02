@@ -1,4 +1,3 @@
-[toc]
 # 1. 命名
 ## 1.1 使用PascalCase为类型命名
 ## 1.2 使用PascalCase为枚举值命名
@@ -17,7 +16,7 @@
 
 # 3. 风格
 ## 3.1 分号可要可不要，但是风格要统一
-## 3.2 相关功能的代码分模块，通过class导出[Toc]
+## 3.2 相关功能的代码分模块，通过class导出
 ```javascript
 // bad
 function floorInternal() { }
